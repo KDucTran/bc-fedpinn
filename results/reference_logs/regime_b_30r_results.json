@@ -1,0 +1,654 @@
+{
+  "constant_sign_flip": {
+    "schedule": "constant",
+    "attack": "sign_flip",
+    "mae_sbp": 19.444541931152344,
+    "mae_dbp": 14.382908821105957,
+    "phys_residual": 20.987678701227363,
+    "atk_rej_rate": 0.06666666666666667,
+    "clean_rej_rate": 0.0,
+    "detection_advantage": 0.06666666666666667,
+    "thresholds_per_round": [
+      {
+        "round": 0,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 1,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 2,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 3,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 4,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 5,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 6,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 7,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 8,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 9,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 10,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 11,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 12,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 13,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 14,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 15,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 16,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 17,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 18,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 19,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 20,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 21,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 22,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 23,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 24,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 25,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 26,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 27,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 28,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 29,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      }
+    ],
+    "elapsed_sec": 3086.3237788677216
+  },
+  "robust_sign_flip": {
+    "schedule": "robust",
+    "attack": "sign_flip",
+    "mae_sbp": 18.74712371826172,
+    "mae_dbp": 12.68781852722168,
+    "phys_residual": 16.02265878157182,
+    "atk_rej_rate": 0.9,
+    "clean_rej_rate": 0.0,
+    "detection_advantage": 0.9,
+    "thresholds_per_round": [
+      {
+        "round": 0,
+        "phys_cap": 1000000.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 1,
+        "phys_cap": 393.10966806474164,
+        "mae_cap": 39.453706082916256
+      },
+      {
+        "round": 2,
+        "phys_cap": 711.073854847752,
+        "mae_cap": 41.86179745454788
+      },
+      {
+        "round": 3,
+        "phys_cap": 84.38113616201227,
+        "mae_cap": 39.59709014129639
+      },
+      {
+        "round": 4,
+        "phys_cap": 59.69545834950534,
+        "mae_cap": 38.098205545425415
+      },
+      {
+        "round": 5,
+        "phys_cap": 59.96463658190642,
+        "mae_cap": 41.345856533145906
+      },
+      {
+        "round": 6,
+        "phys_cap": 48.58958220069192,
+        "mae_cap": 38.43406606636047
+      },
+      {
+        "round": 7,
+        "phys_cap": 47.37523194212479,
+        "mae_cap": 38.9432249923706
+      },
+      {
+        "round": 8,
+        "phys_cap": 47.54307075035791,
+        "mae_cap": 38.82150365905761
+      },
+      {
+        "round": 9,
+        "phys_cap": 43.66580455041366,
+        "mae_cap": 32.06553615913391
+      },
+      {
+        "round": 10,
+        "phys_cap": 41.124526698858084,
+        "mae_cap": 32.83997676868439
+      },
+      {
+        "round": 11,
+        "phys_cap": 38.58257257444209,
+        "mae_cap": 32.41251174907684
+      },
+      {
+        "round": 12,
+        "phys_cap": 35.317781266923376,
+        "mae_cap": 34.292713940811154
+      },
+      {
+        "round": 13,
+        "phys_cap": 32.61631951082401,
+        "mae_cap": 29.097582306480408
+      },
+      {
+        "round": 14,
+        "phys_cap": 31.872120842500173,
+        "mae_cap": 32.70030268688202
+      },
+      {
+        "round": 15,
+        "phys_cap": 30.101293391453122,
+        "mae_cap": 33.99405217008591
+      },
+      {
+        "round": 16,
+        "phys_cap": 29.804921144312075,
+        "mae_cap": 35.68925249757767
+      },
+      {
+        "round": 17,
+        "phys_cap": 28.873270794330935,
+        "mae_cap": 36.17900313472748
+      },
+      {
+        "round": 18,
+        "phys_cap": 27.255578601039527,
+        "mae_cap": 36.804038109207156
+      },
+      {
+        "round": 19,
+        "phys_cap": 27.466035280678486,
+        "mae_cap": 34.68313839902878
+      },
+      {
+        "round": 20,
+        "phys_cap": 27.54315171796624,
+        "mae_cap": 35.99344759788514
+      },
+      {
+        "round": 21,
+        "phys_cap": 26.634787313357258,
+        "mae_cap": 32.86237239990234
+      },
+      {
+        "round": 22,
+        "phys_cap": 25.376053428649904,
+        "mae_cap": 32.89587588300705
+      },
+      {
+        "round": 23,
+        "phys_cap": 24.18932631093807,
+        "mae_cap": 32.79786748170852
+      },
+      {
+        "round": 24,
+        "phys_cap": 22.328241101438344,
+        "mae_cap": 33.2090504327774
+      },
+      {
+        "round": 25,
+        "phys_cap": 22.568395950629494,
+        "mae_cap": 33.09239375209808
+      },
+      {
+        "round": 26,
+        "phys_cap": 22.411352048197656,
+        "mae_cap": 33.09239375209808
+      },
+      {
+        "round": 27,
+        "phys_cap": 21.339585141598093,
+        "mae_cap": 32.93925375709534
+      },
+      {
+        "round": 28,
+        "phys_cap": 21.862552064306076,
+        "mae_cap": 32.85891476230621
+      },
+      {
+        "round": 29,
+        "phys_cap": 21.310197635425215,
+        "mae_cap": 32.150556549263
+      }
+    ],
+    "elapsed_sec": 3070.3338038921356
+  },
+  "constant_label_flip": {
+    "schedule": "constant",
+    "attack": "label_flip",
+    "mae_sbp": 28.599021911621094,
+    "mae_dbp": 11.634790420532227,
+    "phys_residual": 114.2300727150657,
+    "atk_rej_rate": 0.0,
+    "clean_rej_rate": 0.0,
+    "detection_advantage": 0.0,
+    "thresholds_per_round": [
+      {
+        "round": 0,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 1,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 2,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 3,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 4,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 5,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 6,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 7,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 8,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 9,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 10,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 11,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 12,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 13,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 14,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 15,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 16,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 17,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 18,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 19,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 20,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 21,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 22,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 23,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 24,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 25,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 26,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 27,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 28,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 29,
+        "phys_cap": 2500.0,
+        "mae_cap": 100.0
+      }
+    ],
+    "elapsed_sec": 3074.4151725769043
+  },
+  "robust_label_flip": {
+    "schedule": "robust",
+    "attack": "label_flip",
+    "mae_sbp": 19.034698486328125,
+    "mae_dbp": 12.839170455932617,
+    "phys_residual": 16.211595621975984,
+    "atk_rej_rate": 0.9666666666666667,
+    "clean_rej_rate": 0.0,
+    "detection_advantage": 0.9666666666666667,
+    "thresholds_per_round": [
+      {
+        "round": 0,
+        "phys_cap": 1000000.0,
+        "mae_cap": 100.0
+      },
+      {
+        "round": 1,
+        "phys_cap": 419.6147501312255,
+        "mae_cap": 39.79737030639649
+      },
+      {
+        "round": 2,
+        "phys_cap": 197.45235699135173,
+        "mae_cap": 38.366919223499295
+      },
+      {
+        "round": 3,
+        "phys_cap": 86.14947376653498,
+        "mae_cap": 37.05822145729065
+      },
+      {
+        "round": 4,
+        "phys_cap": 62.76314560650913,
+        "mae_cap": 37.59699671573639
+      },
+      {
+        "round": 5,
+        "phys_cap": 62.79400645793568,
+        "mae_cap": 37.11738057384491
+      },
+      {
+        "round": 6,
+        "phys_cap": 54.34824893521398,
+        "mae_cap": 35.49443687162399
+      },
+      {
+        "round": 7,
+        "phys_cap": 48.47271389493077,
+        "mae_cap": 34.58760550680161
+      },
+      {
+        "round": 8,
+        "phys_cap": 43.86577568314292,
+        "mae_cap": 33.93452022380829
+      },
+      {
+        "round": 9,
+        "phys_cap": 41.184541195817424,
+        "mae_cap": 33.55665641651154
+      },
+      {
+        "round": 10,
+        "phys_cap": 37.80411352077831,
+        "mae_cap": 33.385949082565304
+      },
+      {
+        "round": 11,
+        "phys_cap": 35.639168444546776,
+        "mae_cap": 33.30680955600738
+      },
+      {
+        "round": 12,
+        "phys_cap": 35.36726773123307,
+        "mae_cap": 33.18981623420716
+      },
+      {
+        "round": 13,
+        "phys_cap": 33.50704111369739,
+        "mae_cap": 33.203379481983184
+      },
+      {
+        "round": 14,
+        "phys_cap": 29.938854505816376,
+        "mae_cap": 33.12537577209473
+      },
+      {
+        "round": 15,
+        "phys_cap": 28.3980327054804,
+        "mae_cap": 32.80014946203232
+      },
+      {
+        "round": 16,
+        "phys_cap": 27.645137292133683,
+        "mae_cap": 32.80014946203232
+      },
+      {
+        "round": 17,
+        "phys_cap": 26.271814444143118,
+        "mae_cap": 32.81293609666824
+      },
+      {
+        "round": 18,
+        "phys_cap": 25.386172926226518,
+        "mae_cap": 32.81170174665451
+      },
+      {
+        "round": 19,
+        "phys_cap": 24.684702747240934,
+        "mae_cap": 32.866672739791866
+      },
+      {
+        "round": 20,
+        "phys_cap": 23.653024550108466,
+        "mae_cap": 33.00044913406372
+      },
+      {
+        "round": 21,
+        "phys_cap": 23.037466513234925,
+        "mae_cap": 33.02111919460297
+      },
+      {
+        "round": 22,
+        "phys_cap": 22.883830942743483,
+        "mae_cap": 32.833933536052704
+      },
+      {
+        "round": 23,
+        "phys_cap": 22.09340594416531,
+        "mae_cap": 32.89750536556244
+      },
+      {
+        "round": 24,
+        "phys_cap": 21.93946449269382,
+        "mae_cap": 32.90995278863907
+      },
+      {
+        "round": 25,
+        "phys_cap": 21.240246723972664,
+        "mae_cap": 33.049631701946254
+      },
+      {
+        "round": 26,
+        "phys_cap": 20.902575932173296,
+        "mae_cap": 32.83940407924652
+      },
+      {
+        "round": 27,
+        "phys_cap": 20.987447986325364,
+        "mae_cap": 33.06361463947296
+      },
+      {
+        "round": 28,
+        "phys_cap": 21.08366792000857,
+        "mae_cap": 32.652560253047945
+      },
+      {
+        "round": 29,
+        "phys_cap": 19.616582988791034,
+        "mae_cap": 32.86844421739578
+      }
+    ],
+    "elapsed_sec": 3057.681352853775
+  }
+}

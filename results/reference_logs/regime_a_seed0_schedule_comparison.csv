@@ -1,0 +1,5 @@
+Schedule,Attack,MAE SBP,Phys resid.,Atk rej %,Clean rej %,Adv (pp)
+constant,sign_flip,24.85,121.06,12.5,0.0,12.5
+robust,sign_flip,24.6,81.26,62.5,0.0,62.5
+constant,label_flip,24.59,80.57,0.0,0.0,0.0
+robust,label_flip,24.62,82.26,0.0,3.1,-3.1

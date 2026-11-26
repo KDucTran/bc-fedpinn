@@ -1,0 +1,32 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large PulseDB MATLAB archives (never commit patient/waveform binaries)
+data/*.mat
+data/*.zip
+data/raw/
+data/processed/
+
+# Local transient experiment outputs (reference_logs/ is tracked)
+results/runs/
+*.pt
+*.pth
+*.ckpt
+
+# Secrets & environment variables
+.env
+*.pem
+*.key

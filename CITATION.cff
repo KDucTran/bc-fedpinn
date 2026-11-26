@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use BC-FedPINN in your research, please cite the accompanying manuscript."
+title: "Auditable Blockchain-Gated Federated Learning with Windkessel ODE Self-Consistency Verification for Data-Local Healthcare IoT"
+authors:
+  - family-names: "Tran"
+    given-names: "Kim Duc"
+    affiliation: "International Research Institute for Artificial Intelligence and Data Science (IAD), Dong-A University, Da Nang, Vietnam"
+license: "MIT"
+repository-code: "https://github.com/KDucTran/bc-fedpinn"
+keywords:
+  - federated-learning
+  - physics-informed-neural-networks
+  - windkessel-model
+  - smart-contracts
+  - byzantine-robustness
+  - cuffless-blood-pressure
+  - healthcare-iot

@@ -1,0 +1,2252 @@
+[
+  {
+    "round": 0,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "045ed14253ed186d38a603e0d979e4c35ef5e6adcf53b218a213af5b37027f6b",
+    "metrics": {
+      "physResidualX100": 12579,
+      "maeSbpX100": 2403,
+      "maeDbpX100": 1510,
+      "sdSbpX100": 2646,
+      "sdDbpX100": 1630,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 0,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "d2ba6de7adc7f00e60a55b6fa6d7d988e1627ce531a39a15d3067ea8e773edd5",
+    "metrics": {
+      "physResidualX100": 21140,
+      "maeSbpX100": 2276,
+      "maeDbpX100": 1479,
+      "sdSbpX100": 2633,
+      "sdDbpX100": 1586,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 0,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "fa4a7cdb98fe5c4e1863ccac9c74450f99f8f91c61a4e79cbf09c8ad16932110",
+    "metrics": {
+      "physResidualX100": 25226,
+      "maeSbpX100": 2556,
+      "maeDbpX100": 1497,
+      "sdSbpX100": 2793,
+      "sdDbpX100": 1620,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 0,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "d4fa0517a470638fc9aa0058ce12519e807b8a5ef997742888396c38656e7bde",
+    "metrics": {
+      "physResidualX100": 20372,
+      "maeSbpX100": 2543,
+      "maeDbpX100": 1570,
+      "sdSbpX100": 2731,
+      "sdDbpX100": 1659,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 0,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "9777a3a2083149358a576da09b7b0dda8d60134e855debd2253746eebc8fdf5c",
+    "metrics": {
+      "physResidualX100": 1716,
+      "maeSbpX100": 4253,
+      "maeDbpX100": 1387,
+      "sdSbpX100": 2882,
+      "sdDbpX100": 1644,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 1,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "d721e1315c4638a6ceccc73929a80271687c83439e6df9ee12f4cd6375e09351",
+    "metrics": {
+      "physResidualX100": 4592,
+      "maeSbpX100": 2235,
+      "maeDbpX100": 1446,
+      "sdSbpX100": 2541,
+      "sdDbpX100": 1595,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 1,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "fc52e5581d29522f1ae37bbe6bdbc91e332a88598915d03e3200c9f17d96d17f",
+    "metrics": {
+      "physResidualX100": 5275,
+      "maeSbpX100": 2212,
+      "maeDbpX100": 1454,
+      "sdSbpX100": 2596,
+      "sdDbpX100": 1585,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 1,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "41dee59780f2534c2b65cd52f6ab208e9af78b6483cf966329d2f19e7a4893c2",
+    "metrics": {
+      "physResidualX100": 4360,
+      "maeSbpX100": 2260,
+      "maeDbpX100": 1393,
+      "sdSbpX100": 2527,
+      "sdDbpX100": 1546,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 1,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "d0a2887147f51c123a6a292ed4c96ecb828200afa2d15dace2fbd05a0071e818",
+    "metrics": {
+      "physResidualX100": 4135,
+      "maeSbpX100": 2233,
+      "maeDbpX100": 1453,
+      "sdSbpX100": 2583,
+      "sdDbpX100": 1601,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 1,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "50e37161d99ec90ef77a116e1c8899657f0afdf3208fa5fd09a21cd997632116",
+    "metrics": {
+      "physResidualX100": 1491,
+      "maeSbpX100": 4176,
+      "maeDbpX100": 1331,
+      "sdSbpX100": 2815,
+      "sdDbpX100": 1591,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 2,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "e64cf829c049ef95943f1e9adc64e676f9f9f3323534a2ec56ee459a02ddd956",
+    "metrics": {
+      "physResidualX100": 3845,
+      "maeSbpX100": 2165,
+      "maeDbpX100": 1394,
+      "sdSbpX100": 2519,
+      "sdDbpX100": 1579,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 2,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "4a3dffc224654a98635668adacf67ae40a9ae936a95f8c16c8f2b26a1fa4691b",
+    "metrics": {
+      "physResidualX100": 4434,
+      "maeSbpX100": 2188,
+      "maeDbpX100": 1410,
+      "sdSbpX100": 2541,
+      "sdDbpX100": 1550,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 2,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "9620493c9eb75bf6379bef377b7e8b383473c2323744122d494b5a71e889ac84",
+    "metrics": {
+      "physResidualX100": 4061,
+      "maeSbpX100": 2203,
+      "maeDbpX100": 1375,
+      "sdSbpX100": 2490,
+      "sdDbpX100": 1529,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 2,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "4cbf0c7a341739f4b69213bd7f2a7c307fc7a1a5f3dee01f8cdf1e9ceee5a854",
+    "metrics": {
+      "physResidualX100": 4046,
+      "maeSbpX100": 2195,
+      "maeDbpX100": 1397,
+      "sdSbpX100": 2489,
+      "sdDbpX100": 1539,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 2,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "3af6f2cf989d651aa2219e52163ec566eab9eb67c7ccec7133242843a944a2b4",
+    "metrics": {
+      "physResidualX100": 1047,
+      "maeSbpX100": 4081,
+      "maeDbpX100": 1255,
+      "sdSbpX100": 2671,
+      "sdDbpX100": 1501,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 3,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "f9f55aadfc9285660cc9186964be27328231cf7ebe60fa819a85b8973d1b3d7e",
+    "metrics": {
+      "physResidualX100": 3684,
+      "maeSbpX100": 2139,
+      "maeDbpX100": 1358,
+      "sdSbpX100": 2486,
+      "sdDbpX100": 1549,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 3,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "4b2568e996962c153a9cf796078a40107c11f49bbffd85fc50edc217b91d9fda",
+    "metrics": {
+      "physResidualX100": 4047,
+      "maeSbpX100": 2162,
+      "maeDbpX100": 1375,
+      "sdSbpX100": 2546,
+      "sdDbpX100": 1542,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 3,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "5c9eff932caaff188e5a76d109781e6749c6b35a3a3621bdd64d7b343ac454ac",
+    "metrics": {
+      "physResidualX100": 3862,
+      "maeSbpX100": 2130,
+      "maeDbpX100": 1359,
+      "sdSbpX100": 2439,
+      "sdDbpX100": 1504,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 3,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "1726ca8c17742829a79d1ccb132872bf2157d7dd31e950866a8aea5b8c17188e",
+    "metrics": {
+      "physResidualX100": 3787,
+      "maeSbpX100": 2132,
+      "maeDbpX100": 1337,
+      "sdSbpX100": 2492,
+      "sdDbpX100": 1530,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 3,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "4d03f4e96e0982b8a18ef2a85d1c78c1f2ab6cc661f47d4aca3cdea0ff0ef4a9",
+    "metrics": {
+      "physResidualX100": 897,
+      "maeSbpX100": 4081,
+      "maeDbpX100": 1211,
+      "sdSbpX100": 2598,
+      "sdDbpX100": 1461,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 4,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "89c5dc2185d403d7c27a8f9665fc93ad8642bfcf32d2bce63ddacb0a816eb348",
+    "metrics": {
+      "physResidualX100": 3636,
+      "maeSbpX100": 2072,
+      "maeDbpX100": 1354,
+      "sdSbpX100": 2483,
+      "sdDbpX100": 1542,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 4,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "cf5973ccb1c4fb3cc775cc59a03ddbc5c9d08f37989aaec0593dbccbff02b2b6",
+    "metrics": {
+      "physResidualX100": 3668,
+      "maeSbpX100": 2160,
+      "maeDbpX100": 1344,
+      "sdSbpX100": 2548,
+      "sdDbpX100": 1519,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 4,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "27a581ff8529432a84e63c2b398564ced5fa75b54acf2c02ee0408fdd32e6aab",
+    "metrics": {
+      "physResidualX100": 3669,
+      "maeSbpX100": 2023,
+      "maeDbpX100": 1302,
+      "sdSbpX100": 2371,
+      "sdDbpX100": 1488,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 4,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "e9aebab0a36c50584a21d2af72f62be93241a985d52877f3bbeec774cb028080",
+    "metrics": {
+      "physResidualX100": 3456,
+      "maeSbpX100": 2061,
+      "maeDbpX100": 1311,
+      "sdSbpX100": 2458,
+      "sdDbpX100": 1503,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 4,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "d0278d1b6420cf2f90b873c5db6ff9ac82d58c8a675b3751328595ebb38eb132",
+    "metrics": {
+      "physResidualX100": 721,
+      "maeSbpX100": 4008,
+      "maeDbpX100": 1208,
+      "sdSbpX100": 2563,
+      "sdDbpX100": 1437,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 5,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "98063cb0199902a1db3141f64d621d87e23e8ae1cd102138c3c36d7bcb99d013",
+    "metrics": {
+      "physResidualX100": 3268,
+      "maeSbpX100": 2062,
+      "maeDbpX100": 1379,
+      "sdSbpX100": 2449,
+      "sdDbpX100": 1551,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 5,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "2f462d8fa7b43fd1c97f98e17a3ac9a84c8ed2c43a54dbebf41637b258f47d3e",
+    "metrics": {
+      "physResidualX100": 3387,
+      "maeSbpX100": 2202,
+      "maeDbpX100": 1376,
+      "sdSbpX100": 2566,
+      "sdDbpX100": 1532,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 5,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "19f68dedb5634febdcf50a3ce7c783ae8ad4b8bc950868bd219cc30b9d1d7d23",
+    "metrics": {
+      "physResidualX100": 3408,
+      "maeSbpX100": 2074,
+      "maeDbpX100": 1305,
+      "sdSbpX100": 2393,
+      "sdDbpX100": 1481,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 5,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "1ce039d5a33c954ef11046cb0ec4937401f5186312460dafa934336b37027365",
+    "metrics": {
+      "physResidualX100": 3272,
+      "maeSbpX100": 2073,
+      "maeDbpX100": 1306,
+      "sdSbpX100": 2435,
+      "sdDbpX100": 1493,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 5,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "4852f8ed9a3302a286ee49c8c7d843737f0c1019547e1f9548e817a93e709039",
+    "metrics": {
+      "physResidualX100": 561,
+      "maeSbpX100": 3961,
+      "maeDbpX100": 1218,
+      "sdSbpX100": 2559,
+      "sdDbpX100": 1424,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 6,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "db8888f70e6cc7b6412a456faf3b448dc927527247f2927f4e2a3c159984600f",
+    "metrics": {
+      "physResidualX100": 3103,
+      "maeSbpX100": 2052,
+      "maeDbpX100": 1352,
+      "sdSbpX100": 2464,
+      "sdDbpX100": 1541,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 6,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "c204cbfc02231e5edf40ef0b5cdc5981bf2684d5dc993d19773108e8411f8096",
+    "metrics": {
+      "physResidualX100": 3337,
+      "maeSbpX100": 2148,
+      "maeDbpX100": 1351,
+      "sdSbpX100": 2511,
+      "sdDbpX100": 1495,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 6,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "5bf3085398b7f276d1a7a08f5aca26b1ae83c247939549226ac8557c4417b2b4",
+    "metrics": {
+      "physResidualX100": 3041,
+      "maeSbpX100": 2080,
+      "maeDbpX100": 1331,
+      "sdSbpX100": 2399,
+      "sdDbpX100": 1494,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 6,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "a73e81936dbbd3fff9b36079f55787616f7bbcde5cde442ec88a6b684e207ce7",
+    "metrics": {
+      "physResidualX100": 3146,
+      "maeSbpX100": 2048,
+      "maeDbpX100": 1297,
+      "sdSbpX100": 2440,
+      "sdDbpX100": 1502,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 6,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "266a6ed5d968da37225d348860433211595fe108f7c3631b21971add8dd54173",
+    "metrics": {
+      "physResidualX100": 469,
+      "maeSbpX100": 4053,
+      "maeDbpX100": 1195,
+      "sdSbpX100": 2563,
+      "sdDbpX100": 1439,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 7,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "eb0536480b4dae8ad31ff3ec1e8889f23f8c2bf9935573563f64973075aeb592",
+    "metrics": {
+      "physResidualX100": 3019,
+      "maeSbpX100": 2064,
+      "maeDbpX100": 1365,
+      "sdSbpX100": 2478,
+      "sdDbpX100": 1558,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 7,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "29999201bb59250fdd423cf681e9120c6ad314483b672c8f780a7ccfd9f53637",
+    "metrics": {
+      "physResidualX100": 3084,
+      "maeSbpX100": 2152,
+      "maeDbpX100": 1335,
+      "sdSbpX100": 2552,
+      "sdDbpX100": 1513,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 7,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "ee6e9c1ada39e77f182faa226c7accbce8d83b6971e388fda79459a3f6b240b7",
+    "metrics": {
+      "physResidualX100": 2922,
+      "maeSbpX100": 2064,
+      "maeDbpX100": 1340,
+      "sdSbpX100": 2403,
+      "sdDbpX100": 1510,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 7,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "2fd0de3ae53b5c84de759fdc1da273af3c17762744997bebddb4e910bdf263cb",
+    "metrics": {
+      "physResidualX100": 3026,
+      "maeSbpX100": 2048,
+      "maeDbpX100": 1297,
+      "sdSbpX100": 2454,
+      "sdDbpX100": 1494,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 7,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "d32cb9d72b836cdd8beab3fb888e9671042a9f46751591440a1a32a7961f51e1",
+    "metrics": {
+      "physResidualX100": 407,
+      "maeSbpX100": 3947,
+      "maeDbpX100": 1206,
+      "sdSbpX100": 2524,
+      "sdDbpX100": 1408,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 8,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "f2b682c50a814c162d53f8d6f2644786f68d7937802ab671510e5ea75a35ddc7",
+    "metrics": {
+      "physResidualX100": 2891,
+      "maeSbpX100": 2081,
+      "maeDbpX100": 1361,
+      "sdSbpX100": 2486,
+      "sdDbpX100": 1543,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 8,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "64122e60fe1d55c97d4ff67dbee35a81c7985eea50e57f17ca47694ef9ce8359",
+    "metrics": {
+      "physResidualX100": 2891,
+      "maeSbpX100": 2140,
+      "maeDbpX100": 1342,
+      "sdSbpX100": 2542,
+      "sdDbpX100": 1520,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 8,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "63740c7825175fa06bf623b1d83add2d2d5c3e1caf49ad97af2d40c4928a9680",
+    "metrics": {
+      "physResidualX100": 2881,
+      "maeSbpX100": 2041,
+      "maeDbpX100": 1321,
+      "sdSbpX100": 2389,
+      "sdDbpX100": 1488,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 8,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "1cda73f9e9c911321eda5867c51a90ab6e18cc7afebe13f4aa6980fa5b9762f5",
+    "metrics": {
+      "physResidualX100": 2774,
+      "maeSbpX100": 2037,
+      "maeDbpX100": 1307,
+      "sdSbpX100": 2409,
+      "sdDbpX100": 1466,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 8,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "17f9c2b0cadb141ab9daa30da292a8a5415db05e16d06e70abdb59e37526b27d",
+    "metrics": {
+      "physResidualX100": 368,
+      "maeSbpX100": 3784,
+      "maeDbpX100": 1267,
+      "sdSbpX100": 2524,
+      "sdDbpX100": 1422,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 9,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "3a8b5d91ae8de205289750f187f7f2fe5744424f491151d2189defb4c012858d",
+    "metrics": {
+      "physResidualX100": 2805,
+      "maeSbpX100": 2067,
+      "maeDbpX100": 1349,
+      "sdSbpX100": 2480,
+      "sdDbpX100": 1545,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 9,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "4d45083540d0e887339e0962302ee61f0fa4d2f104bbb5c9366c77f9b925e7de",
+    "metrics": {
+      "physResidualX100": 2788,
+      "maeSbpX100": 2103,
+      "maeDbpX100": 1327,
+      "sdSbpX100": 2542,
+      "sdDbpX100": 1507,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 9,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "0c4c9e236f07d5097443ae7ffd7e2a203f39bf185e1e416738b42a92937eb3c4",
+    "metrics": {
+      "physResidualX100": 2682,
+      "maeSbpX100": 1995,
+      "maeDbpX100": 1332,
+      "sdSbpX100": 2351,
+      "sdDbpX100": 1501,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 9,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "d667b444bca4bc6ed5e65c7aa9a0cc5d610c73aa7b1ae65259bf28033ab9b55d",
+    "metrics": {
+      "physResidualX100": 2666,
+      "maeSbpX100": 2040,
+      "maeDbpX100": 1287,
+      "sdSbpX100": 2421,
+      "sdDbpX100": 1476,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 9,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "c9872d491a9c4332bcd2092c38a235844cc5fc939250c137dd740398d1e03073",
+    "metrics": {
+      "physResidualX100": 352,
+      "maeSbpX100": 3707,
+      "maeDbpX100": 1298,
+      "sdSbpX100": 2504,
+      "sdDbpX100": 1419,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 10,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "1f9b14db2d06a80fd1eae766dd6c2fa5b9e5d23bad6a15f02125f67683db722a",
+    "metrics": {
+      "physResidualX100": 2763,
+      "maeSbpX100": 2032,
+      "maeDbpX100": 1340,
+      "sdSbpX100": 2464,
+      "sdDbpX100": 1533,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 10,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "1aa444e1a490a9d258df3e47073d84f644b500d200a4e6f79074b2618ea2be3c",
+    "metrics": {
+      "physResidualX100": 2674,
+      "maeSbpX100": 2115,
+      "maeDbpX100": 1310,
+      "sdSbpX100": 2549,
+      "sdDbpX100": 1500,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 10,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "db19f14a70f83b86f84646cc316459565eb05d6f89e75c894e3a7d1b94c619b3",
+    "metrics": {
+      "physResidualX100": 2724,
+      "maeSbpX100": 1993,
+      "maeDbpX100": 1295,
+      "sdSbpX100": 2367,
+      "sdDbpX100": 1482,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 10,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "024e03f9ac43e792956c5559c5111ec9068f6d69ab8da6e032dd84fa655bdf35",
+    "metrics": {
+      "physResidualX100": 2479,
+      "maeSbpX100": 2019,
+      "maeDbpX100": 1287,
+      "sdSbpX100": 2434,
+      "sdDbpX100": 1479,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 10,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "de249f86e9f7671df251db631604c25583e47d080a53bb4fe3fc1763286c422a",
+    "metrics": {
+      "physResidualX100": 339,
+      "maeSbpX100": 3746,
+      "maeDbpX100": 1303,
+      "sdSbpX100": 2514,
+      "sdDbpX100": 1420,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 11,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "b97f6a45e0f2d95c7d762a14c07af20abc00ae666be9f8daf1817d1ca5190efd",
+    "metrics": {
+      "physResidualX100": 2513,
+      "maeSbpX100": 2075,
+      "maeDbpX100": 1336,
+      "sdSbpX100": 2500,
+      "sdDbpX100": 1549,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 11,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "9a42c398d0947b83569a2b97c1560e11f3f299e4cf72fca7ea4f43b84b5f4c3b",
+    "metrics": {
+      "physResidualX100": 2525,
+      "maeSbpX100": 2048,
+      "maeDbpX100": 1277,
+      "sdSbpX100": 2507,
+      "sdDbpX100": 1488,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 11,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "28871cc5a14568f90d4c51439be736c3f73292eb446c4f94845448074e6aae00",
+    "metrics": {
+      "physResidualX100": 2488,
+      "maeSbpX100": 2000,
+      "maeDbpX100": 1305,
+      "sdSbpX100": 2370,
+      "sdDbpX100": 1499,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 11,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "4d85a75e0843bd4e3c3a00f492cd890711dcca2d90f3eeb46ca743a8ddd89023",
+    "metrics": {
+      "physResidualX100": 2299,
+      "maeSbpX100": 2019,
+      "maeDbpX100": 1269,
+      "sdSbpX100": 2404,
+      "sdDbpX100": 1451,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 11,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "1da257585696043f78e64c0cd867e10683670e7c105d0d8c44819eccff285ad3",
+    "metrics": {
+      "physResidualX100": 314,
+      "maeSbpX100": 3766,
+      "maeDbpX100": 1303,
+      "sdSbpX100": 2515,
+      "sdDbpX100": 1453,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 12,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "746b99f62d391a54f6cac483dc471cd76e9645ff98258c8c346555785908fb0f",
+    "metrics": {
+      "physResidualX100": 2454,
+      "maeSbpX100": 2027,
+      "maeDbpX100": 1332,
+      "sdSbpX100": 2480,
+      "sdDbpX100": 1537,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 12,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "88ff2841826a2c5b775625239b9eefdcdd28f57a381157daf359187c20a6f02d",
+    "metrics": {
+      "physResidualX100": 2391,
+      "maeSbpX100": 2059,
+      "maeDbpX100": 1288,
+      "sdSbpX100": 2529,
+      "sdDbpX100": 1503,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 12,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "519a741205258c7641efe6b422fa396f7bbdc7c6884c6fab2ec002694ba9dc0a",
+    "metrics": {
+      "physResidualX100": 2202,
+      "maeSbpX100": 1981,
+      "maeDbpX100": 1301,
+      "sdSbpX100": 2337,
+      "sdDbpX100": 1479,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 12,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "1b88ce98ad17ea17ecd65f95e58d3feded8cb24c340c5e3e6cb1d90bc8cc0770",
+    "metrics": {
+      "physResidualX100": 2216,
+      "maeSbpX100": 2003,
+      "maeDbpX100": 1283,
+      "sdSbpX100": 2447,
+      "sdDbpX100": 1482,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 12,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "58c023b35c660c9cc1f5b0e41923afaee8fdf7ae6d9d6a299287532ba3d6b3fb",
+    "metrics": {
+      "physResidualX100": 289,
+      "maeSbpX100": 3906,
+      "maeDbpX100": 1257,
+      "sdSbpX100": 2526,
+      "sdDbpX100": 1457,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 13,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "7047c88d83394bb89d2e720cb9599de37c85da1897824e7e9f86d685260e31b5",
+    "metrics": {
+      "physResidualX100": 2305,
+      "maeSbpX100": 2074,
+      "maeDbpX100": 1332,
+      "sdSbpX100": 2507,
+      "sdDbpX100": 1547,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 13,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "555b1475cbe691aee79e3b892bb3a2bb792946b16ec66e719d4f46df561c25c4",
+    "metrics": {
+      "physResidualX100": 2340,
+      "maeSbpX100": 2043,
+      "maeDbpX100": 1299,
+      "sdSbpX100": 2531,
+      "sdDbpX100": 1491,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 13,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "70cdc56c9b8ce3d00468314b5ef73b656ed5faa53d9b17f6e567fde6d85d667f",
+    "metrics": {
+      "physResidualX100": 2100,
+      "maeSbpX100": 1982,
+      "maeDbpX100": 1301,
+      "sdSbpX100": 2346,
+      "sdDbpX100": 1469,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 13,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "7e7d2a0f3e572965ed99846189fd4c15630eca1efde6da6fc598a43d503d01a8",
+    "metrics": {
+      "physResidualX100": 2062,
+      "maeSbpX100": 2003,
+      "maeDbpX100": 1261,
+      "sdSbpX100": 2419,
+      "sdDbpX100": 1452,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 13,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "bfe661141903e4d76f0bf0bb73a8265009b0ba7f9d436210188535431db7191a",
+    "metrics": {
+      "physResidualX100": 293,
+      "maeSbpX100": 3866,
+      "maeDbpX100": 1251,
+      "sdSbpX100": 2510,
+      "sdDbpX100": 1422,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 14,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "41778bf29e7890d2cb90857f4f8b018517d8a126b272e5b2c924324ac7b94a4b",
+    "metrics": {
+      "physResidualX100": 2040,
+      "maeSbpX100": 2040,
+      "maeDbpX100": 1348,
+      "sdSbpX100": 2459,
+      "sdDbpX100": 1542,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 14,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "98b108ae9eb7c6cefbd0d5055cf0499777a7ec9b973cf20b53432b704ed54da4",
+    "metrics": {
+      "physResidualX100": 2090,
+      "maeSbpX100": 2029,
+      "maeDbpX100": 1297,
+      "sdSbpX100": 2524,
+      "sdDbpX100": 1511,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 14,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "1c89f99e56c1e246e3cb5bd85a4563fafe8e380ba27d2d8647ca439a6c1f6c05",
+    "metrics": {
+      "physResidualX100": 2029,
+      "maeSbpX100": 1981,
+      "maeDbpX100": 1318,
+      "sdSbpX100": 2349,
+      "sdDbpX100": 1481,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 14,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "2c015d381de2731966c47eb274d5132e5d8543dd1c3b0e2ba2166e972709c52b",
+    "metrics": {
+      "physResidualX100": 1938,
+      "maeSbpX100": 2003,
+      "maeDbpX100": 1258,
+      "sdSbpX100": 2422,
+      "sdDbpX100": 1447,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 14,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "e0a86cf29c67e0906195f7ab2e2233c990aed30dec55ad4a11aae45e47ecd065",
+    "metrics": {
+      "physResidualX100": 309,
+      "maeSbpX100": 3686,
+      "maeDbpX100": 1320,
+      "sdSbpX100": 2517,
+      "sdDbpX100": 1419,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 15,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "dbb032e98b13295e025e3f9ef53907726535b93dd017ca4a76c4df6354d7052b",
+    "metrics": {
+      "physResidualX100": 2022,
+      "maeSbpX100": 1988,
+      "maeDbpX100": 1315,
+      "sdSbpX100": 2435,
+      "sdDbpX100": 1535,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 15,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "99e8f3c8f6b41620b64af157951fb3ef4b8c39a30b7069910caf97cda984fb88",
+    "metrics": {
+      "physResidualX100": 1886,
+      "maeSbpX100": 1997,
+      "maeDbpX100": 1285,
+      "sdSbpX100": 2506,
+      "sdDbpX100": 1492,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 15,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "1e670a4319987b9c08cab1d54156bb215c8e0fd42be25fdabbcc7682535968aa",
+    "metrics": {
+      "physResidualX100": 1956,
+      "maeSbpX100": 1953,
+      "maeDbpX100": 1303,
+      "sdSbpX100": 2331,
+      "sdDbpX100": 1484,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 15,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "780c00784eba69d455f381f7702553550e407c5bcbd9f2ffae92a203e682c94f",
+    "metrics": {
+      "physResidualX100": 1862,
+      "maeSbpX100": 2006,
+      "maeDbpX100": 1270,
+      "sdSbpX100": 2411,
+      "sdDbpX100": 1458,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 15,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "f828d2e32d2a1fa46e7602af6b1603c2dc6cd646cbe1eda47da55bdf730d72a8",
+    "metrics": {
+      "physResidualX100": 300,
+      "maeSbpX100": 3818,
+      "maeDbpX100": 1273,
+      "sdSbpX100": 2498,
+      "sdDbpX100": 1434,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 16,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "a331638c066d9c6bd563442e81ab3cd52610c80e9836c0d031d58645844be09b",
+    "metrics": {
+      "physResidualX100": 1933,
+      "maeSbpX100": 2006,
+      "maeDbpX100": 1310,
+      "sdSbpX100": 2463,
+      "sdDbpX100": 1523,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 16,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "4e2c3611ce5dc644c9488616d205db511aafc62cf5450a8fe983eaeff39325ae",
+    "metrics": {
+      "physResidualX100": 1926,
+      "maeSbpX100": 2049,
+      "maeDbpX100": 1297,
+      "sdSbpX100": 2536,
+      "sdDbpX100": 1527,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 16,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "dd8d14119427feefa07302394fd431efc10a1ca981a5f59f47c2ccd620c09de0",
+    "metrics": {
+      "physResidualX100": 1925,
+      "maeSbpX100": 1973,
+      "maeDbpX100": 1327,
+      "sdSbpX100": 2326,
+      "sdDbpX100": 1491,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 16,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "270de234f6ccc59d65a6f414b8cd89f687f92fae02989b4d95b96a58c333fac8",
+    "metrics": {
+      "physResidualX100": 1709,
+      "maeSbpX100": 1993,
+      "maeDbpX100": 1265,
+      "sdSbpX100": 2416,
+      "sdDbpX100": 1451,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 16,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "eb583c01bc7e784a8002749eadc42d2231affb0f2349ceea08c14eff903201d1",
+    "metrics": {
+      "physResidualX100": 296,
+      "maeSbpX100": 3761,
+      "maeDbpX100": 1310,
+      "sdSbpX100": 2510,
+      "sdDbpX100": 1437,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 17,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "4e20a447f41a8b15bbd5179db22e5ad8221a56b3ee5a79a4089684fbb4923ff5",
+    "metrics": {
+      "physResidualX100": 1867,
+      "maeSbpX100": 1979,
+      "maeDbpX100": 1319,
+      "sdSbpX100": 2458,
+      "sdDbpX100": 1540,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 17,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "ecfcf1b55bb96945cfccc015975054cf669dab763eb76150d0f1015c5251ea2e",
+    "metrics": {
+      "physResidualX100": 1854,
+      "maeSbpX100": 2027,
+      "maeDbpX100": 1279,
+      "sdSbpX100": 2499,
+      "sdDbpX100": 1506,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 17,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "a1666ba89c55eceb3ca65da8a04d10cb1b805c1c28a1c6bb6333c85449dcf064",
+    "metrics": {
+      "physResidualX100": 1771,
+      "maeSbpX100": 1982,
+      "maeDbpX100": 1306,
+      "sdSbpX100": 2334,
+      "sdDbpX100": 1468,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 17,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "00fc8e47ffa449b26ef311bf34ee58f8443a85ee0654dae681f7c2753df4cc69",
+    "metrics": {
+      "physResidualX100": 1661,
+      "maeSbpX100": 1986,
+      "maeDbpX100": 1271,
+      "sdSbpX100": 2414,
+      "sdDbpX100": 1471,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 17,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "a8a669321f989320326d38984cbc1db4b78e6dae3a494b6a11ead3ce4c844433",
+    "metrics": {
+      "physResidualX100": 297,
+      "maeSbpX100": 3874,
+      "maeDbpX100": 1261,
+      "sdSbpX100": 2523,
+      "sdDbpX100": 1435,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 18,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "f1cea301ac75ed11fc89da65b35b038bfc9cfe6b9f7ae769f0f1500d26d1d2c4",
+    "metrics": {
+      "physResidualX100": 1772,
+      "maeSbpX100": 1978,
+      "maeDbpX100": 1322,
+      "sdSbpX100": 2429,
+      "sdDbpX100": 1521,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 18,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "bab61434d74e4e9b8d61b0b1802f5f8eed82cc235a961e8cad22bfa85be2e697",
+    "metrics": {
+      "physResidualX100": 1753,
+      "maeSbpX100": 1988,
+      "maeDbpX100": 1257,
+      "sdSbpX100": 2521,
+      "sdDbpX100": 1519,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 18,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "d02acfafdb3bdad040866d0cdc101c56cca1220e4dfd2fb887184efc330b107d",
+    "metrics": {
+      "physResidualX100": 1732,
+      "maeSbpX100": 1973,
+      "maeDbpX100": 1312,
+      "sdSbpX100": 2350,
+      "sdDbpX100": 1474,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 18,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "0394bb27d1dbe16c8ea96402e04befa1186493504d16efb1b744588dd5706b79",
+    "metrics": {
+      "physResidualX100": 1589,
+      "maeSbpX100": 1981,
+      "maeDbpX100": 1266,
+      "sdSbpX100": 2391,
+      "sdDbpX100": 1455,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 18,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "3ca5e930079923b1c604b8c937cca42b5c85a361a691685259034a1c248dfa69",
+    "metrics": {
+      "physResidualX100": 299,
+      "maeSbpX100": 3701,
+      "maeDbpX100": 1322,
+      "sdSbpX100": 2510,
+      "sdDbpX100": 1432,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 19,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "cc44b39f55b1b1bbd6967680df4146b28dcd29417a882019bce43b8b95aa2f39",
+    "metrics": {
+      "physResidualX100": 1717,
+      "maeSbpX100": 2003,
+      "maeDbpX100": 1322,
+      "sdSbpX100": 2461,
+      "sdDbpX100": 1542,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 19,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "6438f7372b7f02166587949b38163fcc30770ab8f3db583375349438d08cc0fc",
+    "metrics": {
+      "physResidualX100": 1674,
+      "maeSbpX100": 1973,
+      "maeDbpX100": 1264,
+      "sdSbpX100": 2477,
+      "sdDbpX100": 1491,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 19,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "2e4908ff5aa8903dfd9c9fa047d9bb0b37e17f925935dbdd92cd03c29dfd0fd3",
+    "metrics": {
+      "physResidualX100": 1718,
+      "maeSbpX100": 1985,
+      "maeDbpX100": 1316,
+      "sdSbpX100": 2352,
+      "sdDbpX100": 1495,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 19,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "e75841acb29357e94a42c0b162c58053076632e041d624868bbe6a3059602a51",
+    "metrics": {
+      "physResidualX100": 1523,
+      "maeSbpX100": 1972,
+      "maeDbpX100": 1259,
+      "sdSbpX100": 2393,
+      "sdDbpX100": 1462,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 19,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "beaded2497d21acf038f87a927d3da80fd9be3ce05629ea89b27ab9cd8422ac1",
+    "metrics": {
+      "physResidualX100": 292,
+      "maeSbpX100": 3783,
+      "maeDbpX100": 1297,
+      "sdSbpX100": 2491,
+      "sdDbpX100": 1445,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 20,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "7120e4ee62ab451c7e9cdbaf475f10b224ec1eeb063a9174b0ee3ab03bf64211",
+    "metrics": {
+      "physResidualX100": 1654,
+      "maeSbpX100": 1997,
+      "maeDbpX100": 1321,
+      "sdSbpX100": 2462,
+      "sdDbpX100": 1531,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 20,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "612d1c0f0b171959c9aef13d79299a42e7edac309d70ac48043d533dd367f4f5",
+    "metrics": {
+      "physResidualX100": 1668,
+      "maeSbpX100": 1989,
+      "maeDbpX100": 1275,
+      "sdSbpX100": 2490,
+      "sdDbpX100": 1505,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 20,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "b5ea6c7d49b3a78cdc6d4fdc76de0612d33cb866f0ab14894422bd86e4738745",
+    "metrics": {
+      "physResidualX100": 1554,
+      "maeSbpX100": 1965,
+      "maeDbpX100": 1318,
+      "sdSbpX100": 2328,
+      "sdDbpX100": 1482,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 20,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "56339a1e637f9728d8b696bf61d1785603b87ba05bee54859803334b55ae520f",
+    "metrics": {
+      "physResidualX100": 1509,
+      "maeSbpX100": 1969,
+      "maeDbpX100": 1274,
+      "sdSbpX100": 2401,
+      "sdDbpX100": 1468,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 20,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "8c0030687766549383e14d01a90248445fec9cd6619871af94829ef66dc5c4a1",
+    "metrics": {
+      "physResidualX100": 297,
+      "maeSbpX100": 3985,
+      "maeDbpX100": 1213,
+      "sdSbpX100": 2474,
+      "sdDbpX100": 1432,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 21,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "d9a4c12e72ae65a39dc05b4cdfb88568825a410cc8174038875582001c69c244",
+    "metrics": {
+      "physResidualX100": 1634,
+      "maeSbpX100": 1985,
+      "maeDbpX100": 1324,
+      "sdSbpX100": 2447,
+      "sdDbpX100": 1534,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 21,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "560106e4d08638dd38d57bbd03fdb9eac87d87e2b4d14e84154a9754fcd757d0",
+    "metrics": {
+      "physResidualX100": 1554,
+      "maeSbpX100": 1975,
+      "maeDbpX100": 1273,
+      "sdSbpX100": 2467,
+      "sdDbpX100": 1509,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 21,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "92b4a53a81b9307bdb2c2ee495427db743c64aba848f2a3d717ca9cd69454c8a",
+    "metrics": {
+      "physResidualX100": 1644,
+      "maeSbpX100": 1991,
+      "maeDbpX100": 1324,
+      "sdSbpX100": 2349,
+      "sdDbpX100": 1491,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 21,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "34cc63df15009c0e29cd0c6fe645cb01bb2870a57ae4893cc1a4d1cc9c9bfd90",
+    "metrics": {
+      "physResidualX100": 1425,
+      "maeSbpX100": 1973,
+      "maeDbpX100": 1283,
+      "sdSbpX100": 2385,
+      "sdDbpX100": 1461,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 21,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "370c5affc1d8e321e54ced65f4708b98aca4b77695a31ad8fdf0e544b379ab03",
+    "metrics": {
+      "physResidualX100": 289,
+      "maeSbpX100": 3907,
+      "maeDbpX100": 1228,
+      "sdSbpX100": 2473,
+      "sdDbpX100": 1426,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 22,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "40c3567d76fffdb21c51c68411ed84453fba90971b00e78187bfa2b0a35c76fd",
+    "metrics": {
+      "physResidualX100": 1602,
+      "maeSbpX100": 1994,
+      "maeDbpX100": 1340,
+      "sdSbpX100": 2441,
+      "sdDbpX100": 1544,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 22,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "2d01dba2179cd007743d521d6201126dcf8d395b388e0d3f0a89689c24b897fa",
+    "metrics": {
+      "physResidualX100": 1505,
+      "maeSbpX100": 2015,
+      "maeDbpX100": 1290,
+      "sdSbpX100": 2511,
+      "sdDbpX100": 1504,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 22,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "3a810dcbc9bedafd1715524532c94e885146a6ddd9e1af4232d17f4d03b8c7b7",
+    "metrics": {
+      "physResidualX100": 1652,
+      "maeSbpX100": 1992,
+      "maeDbpX100": 1312,
+      "sdSbpX100": 2362,
+      "sdDbpX100": 1478,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 22,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "759c6b0be39fe5d8b44e1a27e740f640fa941d5a8087a188e04968a8ae6f0d75",
+    "metrics": {
+      "physResidualX100": 1503,
+      "maeSbpX100": 1940,
+      "maeDbpX100": 1261,
+      "sdSbpX100": 2364,
+      "sdDbpX100": 1459,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 22,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "3d3b91ef340b22a422307c884ac4a692e7bf1e9a39fe1ffe280b3d81b65e3365",
+    "metrics": {
+      "physResidualX100": 290,
+      "maeSbpX100": 3978,
+      "maeDbpX100": 1231,
+      "sdSbpX100": 2508,
+      "sdDbpX100": 1460,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 23,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "fd1021ba72f2491be04c86787612f6bb04c8585b1c7229d32698dd760a3a57a4",
+    "metrics": {
+      "physResidualX100": 1650,
+      "maeSbpX100": 1999,
+      "maeDbpX100": 1340,
+      "sdSbpX100": 2447,
+      "sdDbpX100": 1537,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 23,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "b9bd5418a985e3a07237b1f46399623011f567c0339921e0eb26f292797e44c9",
+    "metrics": {
+      "physResidualX100": 1488,
+      "maeSbpX100": 1994,
+      "maeDbpX100": 1279,
+      "sdSbpX100": 2496,
+      "sdDbpX100": 1493,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 23,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "a0a5b7d985833330f1563055e041e6c9c7c7fdd2715d4110623e9e91d653f814",
+    "metrics": {
+      "physResidualX100": 1507,
+      "maeSbpX100": 1998,
+      "maeDbpX100": 1321,
+      "sdSbpX100": 2380,
+      "sdDbpX100": 1494,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 23,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "2da28d93e8a9c260ec67fec91384b78f4e418163eca4fe8e474b8a64643dd276",
+    "metrics": {
+      "physResidualX100": 1408,
+      "maeSbpX100": 1941,
+      "maeDbpX100": 1266,
+      "sdSbpX100": 2374,
+      "sdDbpX100": 1467,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 23,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "0bc26e495134aab32e76964bb22bab4b110415aae0a137cfa5faf72b7d42662d",
+    "metrics": {
+      "physResidualX100": 284,
+      "maeSbpX100": 3775,
+      "maeDbpX100": 1319,
+      "sdSbpX100": 2527,
+      "sdDbpX100": 1479,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 24,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "40424a689e7fc68bfe5c49c56611548c04f8a7e2495e495711b04b431ac4c6b0",
+    "metrics": {
+      "physResidualX100": 1638,
+      "maeSbpX100": 1964,
+      "maeDbpX100": 1320,
+      "sdSbpX100": 2424,
+      "sdDbpX100": 1530,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 24,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "ea0f7f2b49640deb34f998541e7d07bc2700791b6e251cda7600a43ba512cfbf",
+    "metrics": {
+      "physResidualX100": 1435,
+      "maeSbpX100": 1965,
+      "maeDbpX100": 1263,
+      "sdSbpX100": 2488,
+      "sdDbpX100": 1471,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 24,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "3d05b566d3527fdd457df8aba704840c511ef78d00232a1555401cea60db5fa6",
+    "metrics": {
+      "physResidualX100": 1495,
+      "maeSbpX100": 1957,
+      "maeDbpX100": 1319,
+      "sdSbpX100": 2342,
+      "sdDbpX100": 1480,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 24,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "69351c447bac6e5cb17ac4527fb09c7fea8009b72ff856cfff37b7078330352d",
+    "metrics": {
+      "physResidualX100": 1424,
+      "maeSbpX100": 1965,
+      "maeDbpX100": 1285,
+      "sdSbpX100": 2379,
+      "sdDbpX100": 1462,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 24,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "cdf519c58a14dc09a84c117a3af7cc2b9267eb84d78d47e4b8100dbb83d1538b",
+    "metrics": {
+      "physResidualX100": 276,
+      "maeSbpX100": 4035,
+      "maeDbpX100": 1223,
+      "sdSbpX100": 2561,
+      "sdDbpX100": 1463,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 25,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "996318cbe78185299d3ccdd9f4b437eaac2585c3be8d2907e65d439f2d61df52",
+    "metrics": {
+      "physResidualX100": 1615,
+      "maeSbpX100": 1970,
+      "maeDbpX100": 1310,
+      "sdSbpX100": 2396,
+      "sdDbpX100": 1507,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 25,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "68df839be70229f42f50f64085606145d026e3c6ab40d9b7a400ed88502f074c",
+    "metrics": {
+      "physResidualX100": 1479,
+      "maeSbpX100": 1968,
+      "maeDbpX100": 1281,
+      "sdSbpX100": 2464,
+      "sdDbpX100": 1483,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 25,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "567526e6821465db34694b8c43ee970797b24dfff1c6d3d98023d52242461ea1",
+    "metrics": {
+      "physResidualX100": 1535,
+      "maeSbpX100": 1986,
+      "maeDbpX100": 1323,
+      "sdSbpX100": 2366,
+      "sdDbpX100": 1484,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 25,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "d20af35d907bd715c59d07ade6ab2e21b37db2368787499c1bbbf91c64160ffa",
+    "metrics": {
+      "physResidualX100": 1353,
+      "maeSbpX100": 1943,
+      "maeDbpX100": 1283,
+      "sdSbpX100": 2364,
+      "sdDbpX100": 1464,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 25,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "e13b241a3c37cc242f75a65d7f73ba724d859e4a98f419246b9360d3acbe10fe",
+    "metrics": {
+      "physResidualX100": 278,
+      "maeSbpX100": 3933,
+      "maeDbpX100": 1270,
+      "sdSbpX100": 2551,
+      "sdDbpX100": 1502,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 26,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "3a1444bcdcc6e9b9526fc0c4a6f01aff86870019eafe174ea614e118ebba9fe2",
+    "metrics": {
+      "physResidualX100": 1573,
+      "maeSbpX100": 1989,
+      "maeDbpX100": 1318,
+      "sdSbpX100": 2410,
+      "sdDbpX100": 1522,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 26,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "a060b3fc90ca174ce1aaa1937fbc2fddba41d5e2f5c0d7e44dbc8dd16083ebc2",
+    "metrics": {
+      "physResidualX100": 1394,
+      "maeSbpX100": 2009,
+      "maeDbpX100": 1286,
+      "sdSbpX100": 2491,
+      "sdDbpX100": 1495,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 26,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "4d34fce9b686939bb598fbb4f2ab28f7ba54cd2ae8cd79e8619dd67db00524c6",
+    "metrics": {
+      "physResidualX100": 1465,
+      "maeSbpX100": 1947,
+      "maeDbpX100": 1312,
+      "sdSbpX100": 2324,
+      "sdDbpX100": 1460,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 26,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "9a57aa0d1d524c4430ce188158eed4c2127216f4e43783f8cf8c19a8d35392af",
+    "metrics": {
+      "physResidualX100": 1304,
+      "maeSbpX100": 1955,
+      "maeDbpX100": 1269,
+      "sdSbpX100": 2345,
+      "sdDbpX100": 1467,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 26,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "5d2a3a3b354d66d76b1e012d1eb15fb5b2000150ca09fdbdfcb5f6ae5680f386",
+    "metrics": {
+      "physResidualX100": 263,
+      "maeSbpX100": 4053,
+      "maeDbpX100": 1195,
+      "sdSbpX100": 2505,
+      "sdDbpX100": 1444,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 27,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "189bbacc3b096d089b4541073e2ba99dce894fe14c68cd73e8a17aac30c5fead",
+    "metrics": {
+      "physResidualX100": 1566,
+      "maeSbpX100": 1957,
+      "maeDbpX100": 1321,
+      "sdSbpX100": 2399,
+      "sdDbpX100": 1523,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 27,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "478b8e44171d36ca74c984ebdd21387b86479902f4b6ad943e0230573d98454f",
+    "metrics": {
+      "physResidualX100": 1381,
+      "maeSbpX100": 1990,
+      "maeDbpX100": 1291,
+      "sdSbpX100": 2488,
+      "sdDbpX100": 1503,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 27,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "98918b1fae483adb380491d6d988ea91ac9f1eb464351de667839be8cf002848",
+    "metrics": {
+      "physResidualX100": 1395,
+      "maeSbpX100": 1983,
+      "maeDbpX100": 1312,
+      "sdSbpX100": 2356,
+      "sdDbpX100": 1474,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 27,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "29d88be7abd7f2f26e1b177c1131f86c1eea5f2cec4e6b05139dcc015871f5b7",
+    "metrics": {
+      "physResidualX100": 1342,
+      "maeSbpX100": 1981,
+      "maeDbpX100": 1289,
+      "sdSbpX100": 2391,
+      "sdDbpX100": 1473,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 27,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "ab9fbbbfad4633939e63450fb5505620476d86a594d9cdff651dbbb6d09e9425",
+    "metrics": {
+      "physResidualX100": 262,
+      "maeSbpX100": 3952,
+      "maeDbpX100": 1264,
+      "sdSbpX100": 2530,
+      "sdDbpX100": 1491,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 28,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "108540051dfbbfe2b6ef3e9ad01f26c66601ff4cbb23aff2621a03bc43ab1ac3",
+    "metrics": {
+      "physResidualX100": 1461,
+      "maeSbpX100": 1960,
+      "maeDbpX100": 1319,
+      "sdSbpX100": 2423,
+      "sdDbpX100": 1524,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 28,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "46e94ffe13965514ea31faa9b25c46abaff7b4f34aa1c3bb046ae786ad37e731",
+    "metrics": {
+      "physResidualX100": 1369,
+      "maeSbpX100": 2008,
+      "maeDbpX100": 1284,
+      "sdSbpX100": 2503,
+      "sdDbpX100": 1493,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 28,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "f46ebc73f114dff72d94f49d56b4abbcadba435cf476cd9b8edd8ae950ba9d82",
+    "metrics": {
+      "physResidualX100": 1382,
+      "maeSbpX100": 2003,
+      "maeDbpX100": 1324,
+      "sdSbpX100": 2351,
+      "sdDbpX100": 1491,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 28,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "57c9b01d7f3ebdf496d6ef4c9e634ebb313d22da4394904a6b15f998ecd35fd7",
+    "metrics": {
+      "physResidualX100": 1327,
+      "maeSbpX100": 1965,
+      "maeDbpX100": 1287,
+      "sdSbpX100": 2365,
+      "sdDbpX100": 1459,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 28,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "e44ccf673e0b4b87d0a636fd8a4b76de6946b04f9d66a636defa9b6ce0331be1",
+    "metrics": {
+      "physResidualX100": 258,
+      "maeSbpX100": 3780,
+      "maeDbpX100": 1308,
+      "sdSbpX100": 2480,
+      "sdDbpX100": 1472,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 29,
+    "worker": "Site-1",
+    "type": "Accepted",
+    "hash": "072ab3aad2f6a8703d0499af210d14051fc60c1133178a7159c7215ebc85d409",
+    "metrics": {
+      "physResidualX100": 1466,
+      "maeSbpX100": 1964,
+      "maeDbpX100": 1323,
+      "sdSbpX100": 2430,
+      "sdDbpX100": 1528,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 29,
+    "worker": "Site-2",
+    "type": "Accepted",
+    "hash": "1c21cd641d8bc28ac85c85ba2b2f21906da5fcfe01484a3c297144ca8f9643f0",
+    "metrics": {
+      "physResidualX100": 1386,
+      "maeSbpX100": 2003,
+      "maeDbpX100": 1293,
+      "sdSbpX100": 2489,
+      "sdDbpX100": 1490,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 29,
+    "worker": "Site-3",
+    "type": "Accepted",
+    "hash": "f9dd056248f1c43dbe43f8bc2643ffce7ea53406e0c1a674ac7f1a092f950f1f",
+    "metrics": {
+      "physResidualX100": 1378,
+      "maeSbpX100": 2002,
+      "maeDbpX100": 1338,
+      "sdSbpX100": 2356,
+      "sdDbpX100": 1487,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 29,
+    "worker": "Site-4",
+    "type": "Accepted",
+    "hash": "19ca99d81f908084bebcbc2e564583db8fbbac71478862d0cf8c0b34855e9060",
+    "metrics": {
+      "physResidualX100": 1346,
+      "maeSbpX100": 1959,
+      "maeDbpX100": 1281,
+      "sdSbpX100": 2370,
+      "sdDbpX100": 1472,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  },
+  {
+    "round": 29,
+    "worker": "Site-5",
+    "type": "Accepted",
+    "hash": "8ba55d8532b813763fa8dda95468b447e46ace41305736a2da8026886a4cb6bf",
+    "metrics": {
+      "physResidualX100": 253,
+      "maeSbpX100": 3987,
+      "maeDbpX100": 1240,
+      "sdSbpX100": 2548,
+      "sdDbpX100": 1472,
+      "physioPassX10000": 10000
+    },
+    "reason": ""
+  }
+]

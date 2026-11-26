@@ -1,0 +1,46 @@
+# Regime A: Compact Waveform PINN (PINN-Compact, 89,637 exact parameters)
+# Reproduces Tables 3, 4, 5, 7, and 8 of the FGCS manuscript.
+experiment_name: "regime_a_pinn_compact"
+architecture: "pinn_compact"
+hidden_dim: 64
+segment_len: 1250
+
+data:
+  train_mat: "data/VitalDB_Train_Subset.mat"
+  ref_mat: "data/VitalDB_AAMI_Test_Subset.mat"
+  n_sites: 5
+  segs_per_site: 3000
+  max_ref_segments: 512
+  normalization_mode: "site1"   # Broadcasts Site-1 train stats across sites & D_ref
+
+training:
+  rounds: 8
+  local_epochs: 2
+  batch_size: 32
+  lr: 0.001
+  weight_decay: 0.00001
+  use_onecycle: false
+  use_amp: false
+  loss_weights:
+    lam_data: 1.0
+    lam_sbp: 0.5
+    lam_phys: 0.01
+    lam_bc: 0.05
+    lam_physio: 0.1
+    lam_peak: 0.0
+    fedprox_mu: 0.001
+
+gate:
+  k_mad: 3.0
+  window_mode: "accepted_only"
+  window_size: 5
+  phys_floor: 10.0
+  mae_floor: 10.0
+  static_phys_cap: 2500.0
+  static_mae_cap: 100.0
+
+evaluation:
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  scalability_k_grid: [5, 10, 20, 50]
+  scalability_seeds: [0, 1, 2]
+  output_dir: "results/runs/regime_a"

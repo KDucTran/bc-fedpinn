@@ -1,0 +1,46 @@
+# Regime B: Dual-Head Clinical PINN (PINN-DualHead, 293,767 exact parameters)
+# Reproduces Table 6 & Figure 4 (20r/30r All-Submissions vs Accepted-Only W=5 diagnostic).
+experiment_name: "regime_b_pinn_dualhead"
+architecture: "pinn_dualhead"
+hidden_dim: 96
+segment_len: 1250
+
+data:
+  train_mat: "data/VitalDB_Train_Subset.mat"
+  ref_mat: "data/VitalDB_AAMI_Test_Subset.mat"
+  n_sites: 5
+  segs_per_site: 12000
+  max_ref_segments: 666         # Full 666-segment VitalDB AAMI test subset (116 unseen subjects)
+  normalization_mode: "pooled"  # Federated sum/sumsq/count pooled train stats
+
+training:
+  rounds: 30
+  local_epochs: 3
+  batch_size: 128
+  lr: 0.0008
+  weight_decay: 0.0001
+  use_onecycle: true
+  use_amp: true
+  loss_weights:
+    lam_data: 0.15
+    lam_sbp: 4.0
+    lam_phys: 0.005
+    lam_bc: 0.01
+    lam_physio: 0.05
+    lam_peak: 0.50
+    fedprox_mu: 0.00005
+
+gate:
+  k_mad: 3.0
+  window_mode: "all_submissions"   # Set to "accepted_only" to reproduce the W=5 breakdown diagnostic
+  window_rounds: 5                 # 5 rounds * 5 sites = 25 submissions
+  window_size: 5                   # Used only when window_mode == "accepted_only"
+  phys_floor: 10.0
+  mae_floor: 10.0
+  static_phys_cap: 2500.0
+  static_mae_cap: 100.0
+
+evaluation:
+  single_seed: 0
+  diagnostic_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  output_dir: "results/runs/regime_b"

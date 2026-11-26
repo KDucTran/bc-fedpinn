@@ -1,0 +1,5 @@
+py-solc-x==2.0.3
+web3==7.6.0
+eth-tester==0.12.0b2
+py-evm==0.10.1b2
+requests==2.32.3
